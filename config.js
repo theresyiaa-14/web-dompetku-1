@@ -15,8 +15,8 @@
 // (pakai "Project URL" dan kunci "anon public" / "publishable")
 // =====================================
 
-const URL : NEXT_PUBLIC_SUPABASE_URL=https://ptjykvhwtjhhggskoene.supabase.co
-const SUPABASE_ANON_KEY : NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_nmPpppzhPHADT0Cx-OE-EA_VOBskT82
+const SUPABASE_URL = "https://ptjykvhwtjhhggskoene.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_nmPpppzhPHADT0Cx-OE-EA_VOBskT82";
 // Dibaca sebelum Supabase memproses URL (link reset password membawa token di #hash)
 const IS_RECOVERY_LINK = /type=recovery/.test(window.location.hash);
 const URL_AUTH_ERROR = /error_description=([^&]+)/.exec(window.location.hash);
