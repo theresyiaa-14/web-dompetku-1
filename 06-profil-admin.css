@@ -1,0 +1,80 @@
+/* =====================================
+   TOMBOL LOG OUT PADA HALAMAN PROFIL
+===================================== */
+
+.profile-logout-section {
+    margin-top: 20px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #f2dada;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-logout-text h3 {
+    color: #c03939;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.profile-logout-text p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.profile-logout-button {
+    background: var(--red);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.profile-logout-button:hover {
+    background: #c94040;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE UNTUK HP */
+
+@media (max-width: 700px) {
+    .profile-logout-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .profile-logout-button {
+        width: 100%;
+    }
+}
+
+/* TAMBAHAN STYLING ADMIN PANEL */
+.panel table td button.btn-danger {
+    padding: 6px 12px;
+    font-size: 11px;
+}
+
+.page-content .panel code {
+    background: var(--light-green);
+    color: var(--green);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+

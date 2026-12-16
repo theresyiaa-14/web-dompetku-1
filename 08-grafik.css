@@ -1,0 +1,118 @@
+/* =====================================
+   GRAFIK GARIS
+===================================== */
+
+.line-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    margin: 0 auto;
+}
+
+.lc-label {
+    font-size: 10px;
+    fill: var(--muted);
+}
+
+.lc-wrap {
+    position: relative;
+}
+
+.lc-hit {
+    cursor: pointer;
+}
+
+.lc-guide {
+    stroke: #c9d8ce;
+    stroke-width: 1;
+    stroke-dasharray: 3 3;
+}
+
+.lc-point-label {
+    font-size: 10px;
+    font-weight: bold;
+    paint-order: stroke;
+    stroke: #fff;
+    stroke-width: 3px;
+    stroke-linejoin: round;
+}
+
+.lc-tip {
+    position: absolute;
+    top: 4px;
+    z-index: 20;
+    width: 250px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(16, 40, 28, 0.16);
+    padding: 12px 14px;
+    font-size: 12px;
+    pointer-events: none;
+}
+
+.lc-tip-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.lc-tip-sec + .lc-tip-sec {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.lc-tip-head {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.lc-tip-sec.income .lc-tip-head b,
+.lc-tip-sec.income li b {
+    color: #18884a;
+}
+
+.lc-tip-sec.expense .lc-tip-head b,
+.lc-tip-sec.expense li b {
+    color: var(--red);
+}
+
+.lc-tip ul {
+    list-style: none;
+    display: grid;
+    gap: 4px;
+}
+
+.lc-tip li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: var(--text);
+}
+
+.lc-tip li span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.lc-tip li b {
+    white-space: nowrap;
+    font-weight: normal;
+}
+
+.lc-more, .lc-tip-empty {
+    color: var(--muted);
+    font-style: italic;
+}
+
+.lc-hint {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 6px;
+    text-align: center;
+}
+

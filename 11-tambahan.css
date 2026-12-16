@@ -1,0 +1,73 @@
+/* Penanda transaksi baru (24 jam terakhir) */
+.badge-new {
+    background: #fff3cd;
+    color: #8a6100;
+    font-size: 10px;
+    letter-spacing: .5px;
+    margin-left: 4px;
+}
+
+/* Elemen khusus cetak (disembunyikan di layar) */
+.print-only { display: none; }
+@media print {
+    .print-only { display: block; }
+}
+
+/* =====================================
+   TEMA ADMIN (biru tua)
+   Pengguna tetap hijau. Grafik dan nominal pemasukan/pengeluaran memakai
+   warna tetap (hijau/merah), jadi tidak ikut berubah.
+===================================== */
+body.theme-admin {
+    --green: #1e3f8f;
+    --dark-green: #0f2557;
+    --light-green: #e8eefb;
+    --background: #f4f6fb;
+    --text: #1f2a44;
+    --muted: #7a869c;
+    --border: #e3e8f2;
+}
+
+body.theme-admin .menu-label { color: #9db3e0; }
+body.theme-admin .nav-link { color: #d6e0f5; }
+body.theme-admin .nav-link:hover,
+body.theme-admin .nav-link.active { color: var(--green); }
+body.theme-admin .sidebar-tip { background: #1b3a7a; }
+body.theme-admin .sidebar-tip p { color: #c9d6f2; }
+body.theme-admin .logout-button { border-color: #3d5da3; }
+body.theme-admin .page-btn.active { border-color: #c5d3ef; }
+body.theme-admin select:focus-visible { outline-color: rgba(30, 63, 143, 0.22); }
+body.theme-admin th,
+body.theme-admin tfoot td { background: #f8f9fd; }
+body.theme-admin .profile-info input { background: #f8f9fd; }
+
+/* =====================================
+   LUPA SANDI DENGAN KODE VERIFIKASI
+===================================== */
+.forgot-modal .code-input {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 8px;
+}
+
+.resend-code {
+    display: block;
+    width: 100%;
+    margin-top: 14px;
+    border: none;
+    background: transparent;
+    color: #198754;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.resend-code:hover:not(:disabled) {
+    text-decoration: underline;
+}
+
+.resend-code:disabled {
+    color: var(--muted);
+    cursor: default;
+}

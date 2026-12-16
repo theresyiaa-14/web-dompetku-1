@@ -1,0 +1,164 @@
+/* =====================================
+   MENU REKOMENDASI DESKRIPSI (dropdown)
+===================================== */
+
+.desc-field {
+    position: relative;
+}
+
+.desc-field input {
+    padding-right: 46px;
+}
+
+.desc-toggle {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 8px;
+    background: #f3f6f4;
+    color: var(--green);
+    display: grid;
+    place-items: center;
+}
+
+.desc-toggle:hover {
+    background: var(--light-green);
+}
+
+.desc-toggle svg {
+    transition: transform 0.2s;
+}
+
+.desc-field.open .desc-toggle svg {
+    transform: rotate(180deg);
+}
+
+.suggest-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 60;
+    max-height: 340px;
+    overflow-y: auto;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 14px 36px rgba(16, 40, 28, 0.18);
+    padding: 6px;
+    animation: menuIn 0.15s ease;
+}
+
+@keyframes menuIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.sg-head {
+    position: sticky;
+    top: -6px;
+    background: white;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    padding: 10px 10px 5px;
+}
+
+.sg-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: none;
+    background: transparent;
+    color: var(--text);
+    text-align: left;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.sg-item:hover,
+.sg-item:focus-visible {
+    background: #f1f6f3;
+}
+
+.sg-icon {
+    width: 20px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.sg-empty {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 14px 10px;
+    text-align: center;
+}
+
+.legend {
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+.legend b {
+    margin-left: 4px;
+}
+
+tfoot td {
+    font-weight: bold;
+    background: #f9fbf9;
+}
+
+tfoot .total-balance td {
+    font-size: 13px;
+    border-bottom: none;
+}
+
+@media print {
+    .lc-tip {
+        display: none !important;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .summary-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+
+    .page-heading {
+        flex-direction: row !important;
+    }
+
+    .table-wrap {
+        overflow: visible;
+    }
+
+    table {
+        min-width: 0;
+    }
+}
+
+@media (max-width: 700px) {
+    .tx-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .tx-tabs {
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .tx-tab {
+        white-space: nowrap;
+    }
+}

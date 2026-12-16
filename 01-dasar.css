@@ -1,0 +1,36 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --green: #17683b;
+    --dark-green: #10512e;
+    --light-green: #eaf5ed;
+    --background: #f5f8f6;
+    --text: #26372d;
+    --muted: #84918a;
+    --border: #e7eee9;
+    --red: #e45b5b;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
